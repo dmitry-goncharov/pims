@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_colorPrimary">#FF673AB7</color>
+    <color name="light_colorPrimaryVariant">#FF4527A0</color>
+    <color name="light_colorOnPrimary">#FFFFFFFF</color>
+    <color name="light_colorSecondary">#FF03DAC5</color>
+    <color name="light_colorSecondaryVariant">#FF018786</color>
+    <color name="light_colorOnSecondary">#FF000000</color>
+    <color name="light_windowBackground">#FFFAFAFA</color>
+
+    <color name="dark_colorPrimary">#FF5E35B1</color>
+    <color name="dark_colorPrimaryVariant">#FF4527A0</color>
+    <color name="dark_colorOnPrimary">#FF000000</color>
+    <color name="dark_colorSecondary">#FF03DAC5</color>
+    <color name="dark_colorSecondaryVariant">#FF03DAC5</color>
+    <color name="dark_colorOnSecondary">#FF000000</color>
+    <color name="dark_windowBackground">#FF212121</color>
+</resources>

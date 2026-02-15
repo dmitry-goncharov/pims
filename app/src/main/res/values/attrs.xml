@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors -->
+    <attr name="colorPrimaryLight" format="reference|color" />
+    <attr name="colorPrePrimary" format="reference|color" />
+
+    <!-- App controls -->
+    <attr name="appBarOverlay" format="reference" />
+    <attr name="appPopupOverlay" format="reference" />
+</resources>

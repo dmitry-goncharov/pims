@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">pims</string>
+    <string name="app_info">The app for enabling VoLTE and VoWiFi on Google Pixel smartphone.\nThe app uses Shizuku that helps to use system APIs directly without root permission. Therefore, before start the app, you should install and start Shizuku https://shizuku.rikka.app/guide/setup</string>
+    <string name="info">Info</string>
+    <string name="app_desc">After enabling VoLTE and VoWiFi, the options "VoLTE", "Wi-Fi calling" will appear in the SIM card settings on your smartphone.\nWhen updating the system and/or rebooting the device, the settings will be reset, so to use VoLTE and VoWiFi, you will need to enable them again.</string>
+    <string name="volte">VoLTE</string>
+    <string name="vowifi">VoWiFi</string>
+    <string name="volte_supported">VoLTE is supported by device</string>
+    <string name="volte_not_supported">VoLTE is not supported by device</string>
+    <string name="vowifi_supported">VoWiFi is supported by device</string>
+    <string name="vowifi_not_supported">VoWiFi is not supported by device</string>
+    <string name="subscription_info_error">Error getting subscription info</string>
+    <string name="volte_support_info_error">Error getting VoLTE support info by device</string>
+    <string name="vowifi_support_info_error">Error getting VoWiFi support info by device</string>
+    <string name="volte_availability_info_error">Error getting VoLTE availability info by carrier</string>
+    <string name="vowifi_availability_info_error">Error getting VoWiFi availability info by carrier</string>
+    <string name="switch_volte_error">Error switching VoLTE</string>
+    <string name="switch_vowifi_error">Error switching VoWiFi</string>
+    <string name="reset_ims_error">Error resetting IMS</string>
+
+    <string name="display_name_number" translatable="false">%s %s</string>
+</resources>
